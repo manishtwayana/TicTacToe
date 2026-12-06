@@ -1,0 +1,23 @@
+# Visual Studio user and workspace files
+.vs/
+*.suo
+*.user
+
+# Build output
+**/bin/
+**/obj/
+AppPackages/
+TestResults/
+
+# Generated UWP packages
+*.appx
+*.appxbundle
+*.appxupload
+
+# Local signing keys and generated NuGet lock data
+*.pfx
+project.lock.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
